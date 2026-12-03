@@ -520,7 +520,7 @@ dependencies = [
 
 [[package]]
 name = "gluesql-js"
-version = "0.21.0"
+version = "0.21.1"
 dependencies = [
  "console_error_panic_hook",
  "getrandom 0.2.17",
@@ -545,7 +545,7 @@ dependencies = [
 
 [[package]]
 name = "gluesql-opfs-storage"
-version = "0.21.0"
+version = "0.21.1"
 dependencies = [
  "getrandom 0.2.17",
  "gluesql-core",
@@ -592,7 +592,7 @@ dependencies = [
 
 [[package]]
 name = "gluesql-web-storage"
-version = "0.21.0"
+version = "0.21.1"
 dependencies = [
  "getrandom 0.2.17",
  "gloo-storage",
